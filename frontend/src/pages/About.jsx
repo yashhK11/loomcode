@@ -33,11 +33,11 @@ export default function About() {
           <div className="ab-links">
             <a
               className="ab-btn"
-              href="hammadzaki666@gmail.com"
+              href="mailto:hammadzaki666@gmail.com"
               target="_blank"
               rel="noreferrer"
             >
-              <i className="bi bi-box-arrow-up-right"></i> Gmail
+              <i className="bi bi-envelope"></i> Gmail
             </a>
             <a
               className="ab-btn filled"
