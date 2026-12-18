@@ -27,21 +27,21 @@ export default function About() {
         <div className="ab-card">
           <div>
             <div className="ab-label">BUILT BY</div>
-            <div className="ab-name">Yash Kumar</div>
+            <div className="ab-name">Mohd Hammad Ashraf</div>
             <div className="ab-sub">CS Student · Jamia Hamdard University</div>
           </div>
           <div className="ab-links">
             <a
               className="ab-btn"
-              href="https://github.com/yashhK11"
+              href="hammadzaki666@gmail.com"
               target="_blank"
               rel="noreferrer"
             >
-              <i className="bi bi-box-arrow-up-right"></i> GitHub
+              <i className="bi bi-box-arrow-up-right"></i> Gmail
             </a>
             <a
               className="ab-btn filled"
-              href="https://www.linkedin.com/in/yashhkumarr"
+              href="https://www.linkedin.com/in/hammad-ashraf-99372536b/"
               target="_blank"
               rel="noreferrer"
             >
