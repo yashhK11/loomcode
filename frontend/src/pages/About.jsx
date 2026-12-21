@@ -27,21 +27,24 @@ export default function About() {
         <div className="ab-card">
           <div>
             <div className="ab-label">BUILT BY</div>
-            <div className="ab-name">Mohd Hammad Ashraf</div>
+            {/* Name: already correct, no change needed */}
+            <div className="ab-name">Yash Kumar</div>
             <div className="ab-sub">CS Student · Jamia Hamdard University</div>
           </div>
           <div className="ab-links">
+            {/* CHANGE 1: the Gmail button is now your GitHub button */}
             <a
               className="ab-btn"
-              href="mailto:hammadzaki666@gmail.com"
+              href="https://github.com/yashhK11"
               target="_blank"
               rel="noreferrer"
             >
-              <i className="bi bi-envelope"></i> Gmail
+              <i className="bi bi-box-arrow-up-right"></i> GitHub
             </a>
+            {/* CHANGE 2: LinkedIn link is now your own profile */}
             <a
               className="ab-btn filled"
-              href="https://www.linkedin.com/in/hammad-ashraf-99372536b/"
+              href="https://www.linkedin.com/in/yashhkumarr"
               target="_blank"
               rel="noreferrer"
             >
