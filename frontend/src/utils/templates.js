@@ -44,4 +44,61 @@ export const TEMPLATES = [
     label: "Hello World (Python)",
     files: [{ name: "main.py", content: "print('Hello, LoomCode!')\n" }],
   },
+  {
+    id: "hello-ts",
+    label: "Hello World (TypeScript)",
+    files: [
+      {
+        name: "main.ts",
+        content:
+          "const message: string = 'Hello, LoomCode!';\n" +
+          "console.log(message);\n",
+      },
+    ],
+  },
+  {
+    id: "hello-java",
+    label: "Hello World (Java)",
+    files: [
+      {
+        name: "Main.java",
+        content:
+          "public class Main {\n" +
+          "  public static void main(String[] args) {\n" +
+          '    System.out.println("Hello, LoomCode!");\n' +
+          "  }\n" +
+          "}\n",
+      },
+    ],
+  },
+  {
+    id: "hello-cpp",
+    label: "Hello World (C++)",
+    files: [
+      {
+        name: "main.cpp",
+        content:
+          "#include <iostream>\n\n" +
+          "int main() {\n" +
+          '  std::cout << "Hello, LoomCode!" << std::endl;\n' +
+          "  return 0;\n" +
+          "}\n",
+      },
+    ],
+  },
+  {
+    id: "hello-c",
+    label: "Hello World (C)",
+    files: [
+      {
+        name: "main.c",
+        content:
+          "#include <stdio.h>\n\n" +
+          "int main() {\n" +
+          '  printf("Hello, LoomCode!\\n");\n' +
+          "  return 0;\n" +
+          "}\n",
+      },
+    ],
+  },
 ];
